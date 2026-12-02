@@ -222,7 +222,7 @@ function App() {
     <a className="skip" href="#main">К содержанию</a>
     <Header page={page && `${page}/`} />
     <main id="main" tabIndex={-1}>{content}</main>
-    <footer className="wrap footer"><a className="brand" href={url()}><Mark />PatrolRaven</a><External href={profile.github}>GitHub</External><a href={url('#contact')}>Контакты</a><small>Фон галактики: <External href="https://www.eso.org/public/images/eso0932a/">ESO / S. Brunier</External>, CC BY 4.0</small></footer>
+    <footer className="wrap footer"><a className="brand" href={url()}><Mark />PatrolRaven</a><a href={profile.github}>GitHub ↗</a><small>Фон галактики: <External href="https://www.eso.org/public/images/eso0932a/">ESO / S. Brunier</External>, CC BY 4.0</small></footer>
   </>;
 }
 
